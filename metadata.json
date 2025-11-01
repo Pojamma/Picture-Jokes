@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Vision Joke Bot",
+  "description": "An AI-powered comedian that tells you funny jokes about any object you show it. Uses your camera for vision and voice for interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
